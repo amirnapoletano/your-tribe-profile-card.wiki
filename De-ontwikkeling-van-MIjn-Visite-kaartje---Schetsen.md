@@ -53,6 +53,13 @@ Dan probeerde ik alle elementen van mijn schetsen te interpreteren in HTML.
 
 
 
+Uiteindelijk is heb het zo ontwikkeld
+![immagine](https://user-images.githubusercontent.com/81859699/197745925-a57c1694-c1b6-4a8d-80db-8c8c337ce531.png)
+![immagine](https://user-images.githubusercontent.com/81859699/197745957-cabd6c24-944d-4445-9125-f28b2191b2b1.png)
+![immagine](https://user-images.githubusercontent.com/81859699/197745985-47e8bbb9-84bf-4ed0-b8d7-c36cf5931ca4.png)
+
+
+
 
 
 
